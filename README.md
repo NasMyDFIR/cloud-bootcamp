@@ -3,4 +3,4 @@ Updating file
 
 Making new changes git command
 
-Make changes from tutorial/git
+Making changes from tutorial/git
